@@ -6,3 +6,4 @@
 4. You should see each other appear on the screen!
 ![image](https://user-images.githubusercontent.com/61319150/130963459-7b0c79b5-e2f0-4621-bfa3-3afcdfd2e31b.png)
 5. Now drag a file on top of their square to send it to them:
+![ondrop](https://user-images.githubusercontent.com/61319150/130964496-4b93556d-53cc-4cfc-8122-67b551520e2d.gif)
